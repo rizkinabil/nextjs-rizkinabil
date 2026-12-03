@@ -22,7 +22,7 @@ export const Header = () => {
   };
 
   return (
-    <header className="fixed top-3 left-1/2 -translate-x-1/2 z-10 flex justify-center px-4 w-full pointer-events-none">
+    <header className="fixed top-3 left-1/2 -translate-x-1/2 z-40 flex justify-center px-4 w-full pointer-events-none">
       <nav className="flex items-center gap-1 p-0.5 border border-white/15 rounded-full bg-white/10 backdrop-blur pointer-events-auto">
         {navItems.map((item) => {
           const active = isActive(item.href);
